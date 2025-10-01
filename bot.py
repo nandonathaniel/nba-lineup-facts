@@ -13,6 +13,7 @@ intents.message_content = True
 bot = commands.Bot(command_prefix="!", intents=intents)
 
 SEASON_FILES = {
+    "2019-20": "data/new-2019-20.json",
     "2020-21": "data/new-2020-21.json",
     "2021-22": "data/new-2021-22.json",
     "2022-23": "data/new-2022-23.json",

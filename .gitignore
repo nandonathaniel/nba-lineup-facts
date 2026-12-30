@@ -1,1 +1,11 @@
 .env
+.venv
+.claude
+__pycache__/
+*.pyc
+logs/
+web/node_modules/
+web/dist/
+.vercel/
+web/.vercel/
+.DS_Store

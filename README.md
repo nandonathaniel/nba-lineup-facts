@@ -74,10 +74,9 @@ python main.py 2015-16
 python enrich.py
 ```
 
-### 3. Deploy Free to Vercel or GitHub Pages
+### 3. Deploy Free to Vercel
 
-- **Vercel (Live):** Hosted at **[nba-hall-of-pain.vercel.app](https://nba-hall-of-pain.vercel.app)** (Root Directory: `web`).
-- **GitHub Pages (1-Click):** A GitHub Actions workflow is also included at `.github/workflows/deploy-pages.yml` (triggers on `master` / `main`). Enable **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+- **Vercel (Live):** Hosted at **[nba-hall-of-pain.vercel.app](https://nba-hall-of-pain.vercel.app)** (Root Directory: `web`, Build Command: `npm run build`, Output Directory: `dist`).
 
 ### 4. Optional: Run the Discord Bot
 
@@ -117,7 +116,7 @@ nba-lineup-project/
 │           ├── LineupCard.jsx           # Broadcast card with 5 headshots & score breakdown
 │           ├── MemeCardModal.jsx        # 1080px HTML5 Canvas PNG meme card generator
 │           └── LeaderboardView.jsx      # Cursed Index, Tank Commanders, Miracle Upsets
-└── .github/workflows/deploy-pages.yml   # Automated GitHub Pages deployment
+└── .github/workflows/ci.yml             # Automated production build check
 ```
 
 ---
